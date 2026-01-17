@@ -1,0 +1,57 @@
+# יוקרה בעתיקה — Generative Engine Optimization Map
+
+> A תיירות ונופש business.
+
+---
+
+## Pages
+
+### דף הבית
+https://-4dc692c8.zappy5.app
+גלו השכרת דירות נופש בצפת העתיקה עם מערכת הזמנה מקוונת נוחה. חוויית לינה יוקרתית באווירה היסטורית מיוחדת.
+
+### הדירות שלנו
+https://-4dc692c8.zappy5.app/apartments
+בחרו מבין מגוון דירות נופש בצפת העתיקה. כל דירה מעוצבת ומאובזרת ברמה הגבוהה ביותר עם מערכת הזמנה מקוונת נוחה.
+
+### אודות
+https://-4dc692c8.zappy5.app/about
+גלו את הסיפור מאחורי יוקרה בעתיקה, המומחים בהשכרת דירות נופש בצפת העתיקה. חוויית לינה יוקרתית עם שירות אישי.
+
+### צור קשר
+https://-4dc692c8.zappy5.app/contact
+צרו קשר עם יוקרה בעתיקה להזמנת דירות נופש בצפת. מערכת הזמנה מקוונת פשוטה או שירות אישי בטלפון.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-4dc692c8.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-4dc692c8.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-4dc692c8.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About יוקרה בעתיקה
+יוקרה בעתיקה is a business in the תיירות ונופש industry.
+
+## Target Audience
+מטיילים ומחפשי נופש בצפת
+
+## Industry
+תיירות ונופש
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-4dc692c8.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-4dc692c8.zappy5.app/robots.txt
